@@ -7,7 +7,7 @@
       },
       {
         "name": "Goa Beach",
-        "imageUrl": "images/goa.jpg",
+        "imageUrl": "images/goa.png",
         "description": "A vibrant beach destination in India known for its nightlife, palm-lined shores, and water sports."
       }
     ],
@@ -15,12 +15,12 @@
     "temples": [
       {
         "name": "Meenakshi Temple",
-        "imageUrl": "images/meenakshi.jpg",
+        "imageUrl": "images/Meenakshi.jpg",
         "description": "A historic Hindu temple located in Madurai, famous for its colorful gopurams and intricate architecture."
       },
       {
         "name": "Golden Temple",
-        "imageUrl": "images/golden_temple.jpg",
+        "imageUrl": "images/GoldenTemple.jpg",
         "description": "The holiest Sikh shrine located in Amritsar, symbolizing peace, equality, and spiritual harmony."
       }
     ],

@@ -1,85 +1,90 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <title>ExploreMore - Travel Recommendations</title>
-    <style>
-        body {
-            margin: 0;
-            font-family: Arial, sans-serif;
-            background: url("images/background.jpg") no-repeat center center/cover;
-            color: #fff;
-        }
-        nav {
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            background: rgba(0,0,0,0.7);
-            padding: 15px 30px;
-        }
-        nav a {
-            color: #fff;
-            text-decoration: none;
-            margin-right: 15px;
-            font-weight: bold;
-        }
-        .search-box input {
-            padding: 6px;
-        }
-        .search-box button {
-            padding: 6px 10px;
-            cursor: pointer;
-        }
-        .hero {
-            text-align: center;
-            margin-top: 120px;
-        }
-        .hero h1 {
-            font-size: 48px;
-        }
-        .hero p {
-            max-width: 600px;
-            margin: auto;
-            font-size: 18px;
-        }
-        #results {
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: center;
-            margin: 40px;
-            gap: 20px;
-        }
-        .card {
-            background: rgba(0,0,0,0.75);
-            width: 300px;
-            padding: 15px;
-            border-radius: 10px;
-        }
-        .card img {
-            width: 100%;
-            border-radius: 8px;
-        }
-    </style>
+<meta charset="UTF-8">
+<title>ExploreMore | Travel Recommendations</title>
+
+<style>
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(rgba(0,0,0,.55), rgba(0,0,0,.55)),
+                url("images/background.jpg") center/cover no-repeat;
+    color: #fff;
+}
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    backdrop-filter: blur(10px);
+}
+nav a {
+    color: #fff;
+    text-decoration: none;
+    margin-right: 20px;
+    font-weight: 600;
+}
+nav a:hover { color: #ffcc70; }
+
+.search-box input, button {
+    padding: 8px;
+    border-radius: 6px;
+    border: none;
+}
+button {
+    cursor: pointer;
+    background: #ffcc70;
+    font-weight: bold;
+}
+
+.hero {
+    text-align: center;
+    margin-top: 140px;
+}
+.hero h1 { font-size: 50px; }
+
+#results {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    margin: 50px;
+}
+.card {
+    width: 300px;
+    background: rgba(255,255,255,.1);
+    border-radius: 15px;
+    padding: 15px;
+    transition: transform .3s;
+}
+.card:hover { transform: translateY(-8px); }
+.card img {
+    width: 100%;
+    border-radius: 12px;
+}
+</style>
 </head>
+
 <body>
 
 <nav>
-    <div>
-        <a href="#">Home</a>
-        <a href="#about">About Us</a>
-        <a href="#contact">Contact Us</a>
-    </div>
-    <div class="search-box">
-        <input type="text" id="searchInput" placeholder="Search destinations...">
-        <button onclick="searchPlaces()">Search</button>
-        <button onclick="clearResults()">Reset</button>
-    </div>
+  <div>
+    <a href="index.html">Home</a>
+    <a href="about.html">About Us</a>
+    <a href="contact.html">Contact Us</a>
+  </div>
+  <div class="search-box">
+    <input type="text" id="searchInput" placeholder="Beach, Temple, Country">
+    <button onclick="searchPlaces()">Search</button>
+    <button onclick="clearResults()">Reset</button>
+  </div>
 </nav>
 
-<section class="hero">
-    <h1>Discover Your Next Adventure</h1>
-    <p>Explore beaches, temples, and countries across the globe. Let your journey begin with us.</p>
-</section>
+<div class="hero">
+  <h1>Discover. Explore. Travel.</h1>
+  <p>Your gateway to beaches, temples, and countries worldwide.</p>
+</div>
 
 <section id="results"></section>
 
