@@ -1,0 +1,43 @@
+{
+    "beaches": [
+      {
+        "name": "Maldives Beach",
+        "imageUrl": "images/maldives.jpg",
+        "description": "Crystal-clear turquoise waters and pristine white sandy beaches, perfect for relaxation and luxury travel."
+      },
+      {
+        "name": "Goa Beach",
+        "imageUrl": "images/goa.jpg",
+        "description": "A vibrant beach destination in India known for its nightlife, palm-lined shores, and water sports."
+      }
+    ],
+  
+    "temples": [
+      {
+        "name": "Meenakshi Temple",
+        "imageUrl": "images/meenakshi.jpg",
+        "description": "A historic Hindu temple located in Madurai, famous for its colorful gopurams and intricate architecture."
+      },
+      {
+        "name": "Golden Temple",
+        "imageUrl": "images/golden_temple.jpg",
+        "description": "The holiest Sikh shrine located in Amritsar, symbolizing peace, equality, and spiritual harmony."
+      }
+    ],
+    "countries": [
+        {
+          "name": "France",
+          "imageUrl": "images/france.jpg",
+          "description": "Renowned for art, fashion, cuisine, and iconic landmarks like the Eiffel Tower.",
+          "timeZone": "Europe/Paris"
+        },
+        {
+          "name": "Japan",
+          "imageUrl": "images/japan.jpg",
+          "description": "A fascinating country where ancient traditions blend seamlessly with modern technology.",
+          "timeZone": "Asia/Tokyo"
+        }
+      ]
+      
+  }
+  
