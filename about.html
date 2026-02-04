@@ -3,10 +3,29 @@
 <head>
 <title>About Us | ExploreMore</title>
 <style>
-body { font-family: Arial; background:#111; color:#fff; }
+html, body {
+    height: 100%;
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    min-height: 100vh;
+
+    background:
+      linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+      url("image/background.jpg");
+
+    background-size: cover;        /* fills the screen */
+    background-position: center;   /* centers image */
+    background-repeat: no-repeat;  /* no tiling */
+
+    color: #fff;
+}
 nav { padding:20px; }
 nav a { color:#ffcc70; margin-right:20px; text-decoration:none; }
 section { padding:40px; }
+
 </style>
 </head>
 <body>
@@ -23,9 +42,7 @@ section { padding:40px; }
 
   <h2>Our Team</h2>
   <ul>
-    <li>Raghavan – Frontend Developer</li>
-    <li>Ananya – UI Designer</li>
-    <li>Rahul – Travel Research Lead</li>
+    <li>Raghavan – Developer & Maintainer</li>
   </ul>
 </section>
 

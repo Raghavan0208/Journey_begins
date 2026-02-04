@@ -3,7 +3,25 @@
 <head>
 <title>Contact Us | ExploreMore</title>
 <style>
-body { font-family: Arial; background:#0f172a; color:#fff; }
+html, body {
+    height: 100%;
+}
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    min-height: 100vh;
+
+    background:
+      linear-gradient(rgba(0,0,0,0.55), rgba(0,0,0,0.55)),
+      url("image/background.jpg");
+
+    background-size: cover;        /* fills the screen */
+    background-position: center;   /* centers image */
+    background-repeat: no-repeat;  /* no tiling */
+
+    color: #fff;
+}
 nav a { color:#ffcc70; margin-right:20px; text-decoration:none; }
 form { max-width:400px; margin:50px auto; }
 input, textarea, button {
